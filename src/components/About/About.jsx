@@ -1,13 +1,13 @@
 import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
-import profileImage from '../../assets/ppp.jpg';
+import profileImage from '../../assets/env.png';
 
 const TYPING_TEXTS = [
   'Full Stack Developer',
-  'Cyber Security Enthusiast',
+  
   'React & Node.js Developer',
-  'Future SOC Analyst',
+  
 ];
 
 const BUTTON_STYLES = {
